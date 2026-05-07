@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "glfw",
+        "License": "Zlib",
+        "License File": "LICENSE.md",
+        "Version Number": "b35641f4a3c62aa86a0b3c983d163bc0fe36026d",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/glfw/glfw@b35641f4a3c62aa86a0b3c983d163bc0fe36026d",
+        "Description": "第三方软件glfw，OpenGL/Vulkan应用程序开发框架"
+    }
+]
